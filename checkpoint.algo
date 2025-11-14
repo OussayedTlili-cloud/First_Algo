@@ -1,0 +1,38 @@
+ALGORITHME ANALYSER_PHRASE
+
+VARIABLES
+    CH : CARACTERE
+    LONGUEUR, MOTS, VOYELLES : ENTIER
+
+DEBUT
+    LONGUEUR ← 0
+    MOTS ← 1
+    VOYELLES ← 0
+
+    ECRIRE("ENTREZ UNE PHRASE QUI SE TERMINE PAR UN POINT : ")
+
+    LIRE(CH)
+
+    TANT QUE CH ≠ '.' FAIRE
+
+        LONGUEUR ← LONGUEUR + 1
+
+        SI CH = ' ' ALORS
+            MOTS ← MOTS + 1
+        FINSI
+
+        SI CH = 'A' OU CH = 'E' OU CH = 'I' OU CH = 'O' OU CH = 'U' OU CH = 'Y'
+           OU CH = 'a' OU CH = 'e' OU CH = 'i' OU CH = 'o' OU CH = 'u' OU CH = 'y'
+        ALORS
+            VOYELLES ← VOYELLES + 1
+        FINSI
+
+        LIRE(CH)
+
+    FIN TANT QUE
+
+    ECRIRE("LONGUEUR DE LA PHRASE = ", LONGUEUR)
+    ECRIRE("NOMBRE DE MOTS = ", MOTS)
+    ECRIRE("NOMBRE DE VOYELLES = ", VOYELLES)
+
+FIN
